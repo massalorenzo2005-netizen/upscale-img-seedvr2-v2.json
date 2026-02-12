@@ -1,0 +1,78 @@
+{
+  "input": {
+    "workflow": {
+      "104": {
+        "inputs": {
+          "value": 36
+        },
+        "class_type": "SeedVR2BlockSwap",
+        "_meta": {
+          "title": "SeedVR2BlockSwap"
+        }
+      },
+      "108": {
+        "inputs": {
+          "filename": "seedvr2_ema_7b_fp16.safetensors",
+          "images": [
+            "116",
+            0
+          ],
+          "block_swap_config": [
+            "104",
+            0
+          ]
+        },
+        "class_type": "SeedVR2",
+        "_meta": {
+          "title": "SeedVR2"
+        }
+      },
+      "116": {
+        "inputs": {
+          "anything": [
+            "130",
+            0
+          ]
+        },
+        "class_type": "easy cleanGpuUsed",
+        "_meta": {
+          "title": "easy cleanGpuUsed"
+        }
+      },
+      "117": {
+        "inputs": {
+          "anything": [
+            "108",
+            0
+          ]
+        },
+        "class_type": "easy cleanGpuUsed",
+        "_meta": {
+          "title": "easy cleanGpuUsed"
+        }
+      },
+      "130": {
+        "inputs": {
+          "image": "face_06_wink_00003_dd.png"
+        },
+        "class_type": "LoadImage",
+        "_meta": {
+          "title": "LoadImage"
+        }
+      },
+      "131": {
+        "inputs": {
+          "filename_prefix": "Instara_upscaled",
+          "images": [
+            "108",
+            0
+          ]
+        },
+        "class_type": "SaveImage",
+        "_meta": {
+          "title": "SaveImage"
+        }
+      }
+    }
+  }
+}
